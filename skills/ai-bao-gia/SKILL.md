@@ -16,6 +16,8 @@ metadata:
 
 # AI Báo Giá - Xuất Báo Giá Chuyên Nghiệp Chuẩn Thương Hiệu
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này giúp nhân viên kinh doanh tại Việt Nam lập nhanh bảng báo giá (Quotation / Price Quote) chuẩn chỉnh về mặt thương mại, kế toán - thuế và thẩm mỹ thương hiệu, sẵn sàng xuất ra file PDF để gửi khách hàng B2B hoặc B2C.
 
 ## Khi nào kích hoạt (When to Use)

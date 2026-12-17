@@ -1,6 +1,6 @@
 {
   "name": "ai-bao-gia",
-  "displayName": "AI Báo Giá - Xuất báo giá PDF theo mẫu thương hiệu",
+  "displayName": "AI Báo Giá - Export branded PDF and HTML commercial quotations | Xuất báo giá PDF theo mẫu thương hiệu",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-bao-gia",
   "homepage": "https://github.com/vbc-official/ai-bao-gia",
-  "description": "Xuất báo giá PDF theo mẫu thương hiệu. Dành cho Nhân viên kinh doanh.",
+  "description": "Export branded PDF and HTML commercial quotations. Xuất báo giá PDF theo mẫu thương hiệu. Target: Sales Staff / Nhân viên kinh doanh.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khách hàng yêu cầu gửi báo giá chính thức (PDF/HTML) cho sản phẩm, dịch vụ, gói giải pháp hoặc dự án",
