@@ -14,7 +14,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Báo Giá — Xuất Báo Giá Chuyên Nghiệp Chuẩn Thương Hiệu
+# AI Báo Giá - Xuất Báo Giá Chuyên Nghiệp Chuẩn Thương Hiệu
 
 Kỹ năng này giúp nhân viên kinh doanh tại Việt Nam lập nhanh bảng báo giá (Quotation / Price Quote) chuẩn chỉnh về mặt thương mại, kế toán - thuế và thẩm mỹ thương hiệu, sẵn sàng xuất ra file PDF để gửi khách hàng B2B hoặc B2C.
 
@@ -27,7 +27,7 @@ Kỹ năng này giúp nhân viên kinh doanh tại Việt Nam lập nhanh bảng
 
 ## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
 
-Khi người dùng chưa cung cấp đủ dữ liệu, hãy chủ động hỏi tối đa 3–5 ý trọng tâm hoặc áp dụng giá trị mặc định thông minh (Smart Defaults) và đánh dấu `[Cần xác nhận]`:
+Khi người dùng chưa cung cấp đủ dữ liệu, hãy chủ động hỏi tối đa 3-5 ý trọng tâm hoặc áp dụng giá trị mặc định thông minh (Smart Defaults) và đánh dấu `[Cần xác nhận]`:
 
 1. **Thông tin Bên bán (Đơn vị báo giá):**
    - Tên công ty/hộ kinh doanh, Mã số thuế (MST), địa chỉ, hotline, email, người lập báo giá.
@@ -64,7 +64,7 @@ Khi người dùng chưa cung cấp đủ dữ liệu, hãy chủ động hỏi 
 
 ## Xử lý tình huống đặc thù (Edge Cases)
 
-- **Báo giá nhiều phương án (Good / Better / Best):** Trình bày thành 2–3 bảng tách biệt hoặc bảng so sánh gói (Cơ bản – Tiêu chuẩn – Cao cấp) kèm ghi chú chỉ chọn 1 phương án khi ký xác nhận.
+- **Báo giá nhiều phương án (Good / Better / Best):** Trình bày thành 2-3 bảng tách biệt hoặc bảng so sánh gói (Cơ bản - Tiêu chuẩn - Cao cấp) kèm ghi chú chỉ chọn 1 phương án khi ký xác nhận.
 - **Đơn hàng có chi phí phát sinh tùy chọn (Optional Add-ons):** Tách thành mục *Hạng mục tùy chọn (không cộng vào tổng thanh toán chính)* để khách hàng không bị choáng bởi tổng giá trị ban đầu.
 - **Khách hàng yêu cầu báo giá bằng ngoại tệ (USD):** Hiển thị song song đơn giá USD và quy đổi tạm tính sang VNĐ theo tỷ giá bán ra của ngân hàng (Vietcombank) tại ngày lập báo giá.
 - **Quy tắc đọc số tiền bằng chữ tiếng Việt:**
@@ -72,7 +72,7 @@ Khi người dùng chưa cung cấp đủ dữ liệu, hãy chủ động hỏi 
   - Dùng đúng *"nghìn"* (hoặc *"ngàn"* nhất quán), *"linh"* / *"lẻ"* cho hàng chục bằng 0, *"lăm"* cho số 5 đứng sau hàng chục ≥ 1 (ví dụ: *mười lăm triệu*, *hai mươi lăm nghìn*).
   - Đối với số tiền lớn (hàng tỷ), tách nhóm 3 chữ số rõ ràng để tránh nhầm lẫn khi kế toán kiểm tra.
 - **Phân biệt báo giá B2B và B2C:**
-  - **B2B:** Ưu tiên tính trang trọng, đầy đủ MST hai bên, điều khoản xuất hóa đơn GTGT điện tử, tiến độ thanh toán theo đợt (tạm ứng – giao hàng – nghiệm thu – bảo hành) và người ký có thẩm quyền.
+  - **B2B:** Ưu tiên tính trang trọng, đầy đủ MST hai bên, điều khoản xuất hóa đơn GTGT điện tử, tiến độ thanh toán theo đợt (tạm ứng - giao hàng - nghiệm thu - bảo hành) và người ký có thẩm quyền.
   - **B2C:** Ưu tiên sự trực quan, nêu rõ giá niêm yết vs giá ưu đãi, tổng tiền cuối cùng đã bao gồm VAT và phí lắp đặt/vận chuyển để khách hàng ra quyết định nhanh.
 - **Đóng gói file bàn giao:**
   - Luôn xuất kèm tên file gợi ý chuẩn hóa: `BaoGia_[TenKhachHang]_[MaBaoGia]_[YYYYMMDD].pdf`.
@@ -87,7 +87,7 @@ Một bộ sản phẩm đầu ra chuẩn của **AI Báo Giá** gồm:
 2. **Khối thông tin Khách hàng (Bill To):** Tên đơn vị/khách hàng, MST (nếu B2B), Người nhận, SĐT/Email, Địa chỉ giao hàng/lắp đặt.
 3. **Bảng chi tiết hạng mục:** Cột chuẩn `STT | Tên hàng hóa / Dịch vụ & Quy cách | ĐVT | SL | Đơn giá (VNĐ) | Chiết khấu | Thành tiền (VNĐ)`. Có thể thêm cột `Thuế suất` nếu đơn hàng trộn nhiều mức VAT.
 4. **Khối tổng kết tài chính:** Cộng tiền hàng, Chiết khấu thêm (nếu có), Thuế GTGT (8%/10%), **Tổng cộng thanh toán** (in đậm, nổi bật màu thương hiệu), và dòng **Bằng chữ: ...** in nghiêng.
-5. **Điều khoản & Thông tin chuyển khoản:** Chia 2 cột gọn gàng — Bên trái là Điều khoản thanh toán, thời gian giao hàng, bảo hành, điều kiện phát sinh; Bên phải là Thông tin tài khoản ngân hàng nhận tiền (kèm ghi chú nội dung chuyển khoản theo Mã báo giá).
+5. **Điều khoản & Thông tin chuyển khoản:** Chia 2 cột gọn gàng - Bên trái là Điều khoản thanh toán, thời gian giao hàng, bảo hành, điều kiện phát sinh; Bên phải là Thông tin tài khoản ngân hàng nhận tiền (kèm ghi chú nội dung chuyển khoản theo Mã báo giá).
 6. **Chân trang & Xác nhận (Signatures):** Đại diện Bên bán (Ký, ghi rõ họ tên/đóng dấu) và Xác nhận của Bên mua (nếu dùng làm đơn đặt hàng kiêm báo giá).
 7. **Tin nhắn gửi kèm (Bonus):** 1 mẫu email/tin nhắn Zalo ngắn gọn, lịch sự để nhân viên kinh doanh gửi file PDF cho khách.
 

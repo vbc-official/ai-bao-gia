@@ -1,4 +1,4 @@
-# Mẫu Tham Khảo & Ví Dụ Thực Tế — AI Báo Giá
+# Mẫu Tham Khảo & Ví Dụ Thực Tế - AI Báo Giá
 
 ## Mẫu 1: Khung HTML-to-PDF Print-Ready Chuẩn A4 (B2B/B2C)
 
@@ -27,7 +27,7 @@
     <div><strong>[TÊN CÔNG TY BÊN BÁN]</strong><br>MST: [031xxxxxxx]<br>Đ/c: [Địa chỉ]<br>Hotline: [SĐT]</div>
     <div class="title">BẢNG BÁO GIÁ<br><span style="font-size:12px;color:#4b5563;">Số: [BG-2026-001] | Ngày: [DD/MM/YYYY]</span></div>
   </div>
-  <p><strong>Kính gửi:</strong> [Tên Công ty / Ông/Bà Khách hàng] — MST: [MST nếu B2B] — Đ/c: [Địa chỉ]</p>
+  <p><strong>Kính gửi:</strong> [Tên Công ty / Ông/Bà Khách hàng] - MST: [MST nếu B2B] - Đ/c: [Địa chỉ]</p>
   <table>
     <thead><tr><th>STT</th><th>Hạng mục & Quy cách</th><th>ĐVT</th><th class="num">SL</th><th class="num">Đơn giá</th><th class="num">CK</th><th class="num">Thành tiền</th></tr></thead>
     <tbody><tr><td>1</td><td>[Tên sản phẩm/dịch vụ]</td><td>[Gói]</td><td class="num">1</td><td class="num">10.000.000</td><td class="num">0%</td><td class="num">10.000.000</td></tr></tbody>
@@ -64,7 +64,7 @@ Trân trọng,
 [Họ tên] - [Chức vụ] | [SĐT/Zalo]
 ```
 
-## Ví Dụ Hoàn Chỉnh (Worked Example — B2B SaaS & Triển Khai)
+## Ví Dụ Hoàn Chỉnh (Worked Example - B2B SaaS & Triển Khai)
 
 **BẢNG BÁO GIÁ SỐ: `BG-2026-0418`** | Ngày phát hành: `17/04/2026` | Hiệu lực đến: `02/05/2026`
 
@@ -81,4 +81,4 @@ Trân trọng,
 - **Thuế GTGT (VAT 8%):** `2.800.000 VNĐ` *(Áp dụng theo quy định giảm thuế GTGT hiện hành)*
 - **Tổng cộng thanh toán:** **`37.800.000 VNĐ`**
 - **Bằng chữ:** *Ba mươi bảy triệu tám trăm nghìn đồng chẵn.*
-- **Thanh toán:** Tạm ứng 50% (`18.900.000 VNĐ`) khi xác nhận đơn hàng; 50% còn lại trong vòng 05 ngày sau khi nghiệm thu và xuất hóa đơn GTGT. STK: `1903688899901` — Techcombank CN TP.HCM — Chủ TK: Công ty TNHH Giải Pháp Số Minh Khôi.
+- **Thanh toán:** Tạm ứng 50% (`18.900.000 VNĐ`) khi xác nhận đơn hàng; 50% còn lại trong vòng 05 ngày sau khi nghiệm thu và xuất hóa đơn GTGT. STK: `1903688899901` - Techcombank CN TP.HCM - Chủ TK: Công ty TNHH Giải Pháp Số Minh Khôi.

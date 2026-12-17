@@ -1,6 +1,6 @@
-# AI Báo Giá (`AI-27`)
+# AI Báo Giá
 
-> **Xuất báo giá PDF theo mẫu thương hiệu.** — Dành cho **Nhân viên kinh doanh** | Phân nhóm: **Việt Nam** | Danh mục: `Business, Documents, Made for Vietnam`
+> **Xuất báo giá PDF theo mẫu thương hiệu.** - Dành cho **Nhân viên kinh doanh** | Phân nhóm: **Việt Nam** | Danh mục: `Business, Documents, Made for Vietnam`
 
 Xuất báo giá PDF theo mẫu thương hiệu.
 
@@ -23,8 +23,8 @@ Xuất báo giá PDF theo mẫu thương hiệu.
 
 ## Tài liệu bên trong
 
-- [skills/ai-bao-gia/SKILL.md](./skills/ai-bao-gia/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-bao-gia/references/templates.md](./skills/ai-bao-gia/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-bao-gia/SKILL.md](./skills/ai-bao-gia/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-bao-gia/references/templates.md](./skills/ai-bao-gia/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +46,5 @@ Chép thư mục `skills/ai-bao-gia/` vào thư mục skills tương ứng (`~/.
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
