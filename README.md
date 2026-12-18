@@ -1,20 +1,20 @@
 # AI Báo Giá
 
-> **EN:** Export branded PDF and HTML commercial quotations | **VI:** Xuất báo giá PDF theo mẫu thương hiệu
-> **Target Users / Đối tượng:** Sales Staff / Nhân viên kinh doanh | **Group:** Việt Nam | **Categories:** `Business, Documents, Made for Vietnam`
+> **Mô tả:** Xuất báo giá PDF theo mẫu thương hiệu
+> **Đối tượng:** Nhân viên kinh doanh | **Nhóm:** Việt Nam | **Danh mục:** `Business, Documents, Made for Vietnam`
 
-Export branded PDF and HTML commercial quotations. Xuất báo giá PDF theo mẫu thương hiệu.
+Xuất báo giá PDF theo mẫu thương hiệu.
 
 ---
 
-## When to Use / Khi nào sử dụng
+## Khi nào sử dụng
 
 - Khách hàng yêu cầu gửi báo giá chính thức (PDF/HTML) cho sản phẩm, dịch vụ, gói giải pháp hoặc dự án.
 - Cần chuyển đổi danh sách hạng mục thô (Excel, tin nhắn Zalo, email) thành bảng báo giá có mã số, ngày hiệu lực, chiết khấu và thuế VAT rõ ràng.
 - Cần tạo mẫu báo giá mang nhận diện thương hiệu riêng (logo, màu chủ đạo, chân trang pháp lý, thông tin tài khoản ngân hàng).
 - Cần tùy biến linh hoạt giữa báo giá B2B (đầy đủ Mã số thuế, người đại diện, điều khoản tạm ứng/nghiệm thu) và B2C (gọn nhẹ, nhấn mạnh ưu đãi, tổng tiền cuối cùng).
 
-## Workflow / Quy trình thực hiện
+## Quy trình thực hiện
 
 1. **Phân loại đối tượng & Ngữ cảnh:**
 2. **Chuẩn hóa dữ liệu bảng tính & Công thức:**
@@ -22,35 +22,35 @@ Export branded PDF and HTML commercial quotations. Xuất báo giá PDF theo m�
 4. **Thiết kế bố cục HTML-to-PDF Print-Ready:**
 5. **Kiểm tra chéo & Xuất bàn giao:**
 
-## Inside This Skill / Tài liệu bên trong
+## Tài liệu bên trong
 
-- [skills/ai-bao-gia/SKILL.md](./skills/ai-bao-gia/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
-- [skills/ai-bao-gia/references/templates.md](./skills/ai-bao-gia/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
+- [skills/ai-bao-gia/SKILL.md](./skills/ai-bao-gia/SKILL.md) - Tài liệu hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và tiêu chuẩn kiểm tra.
+- [skills/ai-bao-gia/references/templates.md](./skills/ai-bao-gia/references/templates.md) - Biểu mẫu và ví dụ thực tế sẵn sàng áp dụng.
 
 ---
 
-## Installation / Cài đặt
+## Hướng dẫn cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-bao-gia.git
 ```
 
-### Antigravity (Plugin)
-Copy `ai-bao-gia/` into your plugins directory / Chép thư mục `ai-bao-gia/` vào:
+### Antigravity (Dạng Plugin)
+Chép thư mục `ai-bao-gia/` vào thư mục plugins:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-bao-gia\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-bao-gia/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
-Copy `skills/ai-bao-gia/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Dạng Skill độc lập)
+Chép thư mục `skills/ai-bao-gia/` vào `~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án của bạn.
 
 ---
 
-## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+## Chức năng Cốt lõi
 
-1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-bao-gia/SKILL.md` and bilingual templates in `skills/ai-bao-gia/references/templates.md`.
-2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+1. **Thực thi AI có cấu trúc:** Nạp toàn bộ quy trình vận hành trong `skills/ai-bao-gia/SKILL.md` và biểu mẫu chuẩn tại `skills/ai-bao-gia/references/templates.md`.
+2. **Kiểm tra dữ liệu đầu vào:** Xác thực các trường ngữ cảnh bắt buộc (`goal`, `context`, `audience`, `outputFormat`) trước khi thực thi.
 
-### Sample Prompts / Câu lệnh mẫu
+### Câu lệnh mẫu
 - *"Khách hàng yêu cầu gửi báo giá chính thức (PDF/HTML) cho sản phẩm, dịch vụ, gói giải pháp hoặc dự án"*
 - *"Cần chuyển đổi danh sách hạng mục thô (Excel, tin nhắn Zalo, email) thành bảng báo giá có mã số, ngày hiệu lực, chiết khấu và thuế VAT rõ ràng"*
 - *"Cần tạo mẫu báo giá mang nhận diện thương hiệu riêng (logo, màu chủ đạo, chân trang pháp lý, thông tin tài khoản ngân hàng)"*
@@ -72,7 +72,7 @@ Mẫu HTML/CSS in A4 chuẩn được đính kèm tại `templates/mau-van-ban-a
 
 ---
 
-## License / Giấy phép
+## Giấy phép
 
-Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
-Published by [Vietnam Enterprise Community Development Co., Ltd. (VBC)](https://github.com/vbc-official).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Bản quyền (c) 2026 Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC).
+Xuất bản bởi [Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC)](https://github.com/vbc-official).

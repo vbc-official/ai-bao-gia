@@ -1,23 +1,23 @@
 ---
 name: ai-bao-gia
 description: >-
-  Use when applying AI Báo Giá: Xuất báo giá PDF theo mẫu thương hiệu cho doanh nghiệp B2B và khách hàng B2C tại Việt Nam, chuẩn hóa thông tin pháp lý, bảng hạng mục chiết khấu, thuế VAT 8%-10%, số tiền bằng chữ tiếng Việt và bố cục in ấn HTML-to-PDF.
+  Kích hoạt khi: Xuất báo giá PDF theo mẫu thương hiệu cho doanh nghiệp B2B và khách hàng B2C tại Việt Nam, chuẩn hóa thông tin pháp lý, bảng hạng mục chiết khấu, thuế VAT 8%-10%, số tiền bằng chữ tiếng Việt và bố cục in ấn HTML-to-PDF.
 ---
 
 # AI Báo Giá - Xuất Báo Giá Chuyên Nghiệp Chuẩn Thương Hiệu
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Kỹ năng này giúp nhân viên kinh doanh tại Việt Nam lập nhanh bảng báo giá (Quotation / Price Quote) chuẩn chỉnh về mặt thương mại, kế toán - thuế và thẩm mỹ thương hiệu, sẵn sàng xuất ra file PDF để gửi khách hàng B2B hoặc B2C.
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Khách hàng yêu cầu gửi báo giá chính thức (PDF/HTML) cho sản phẩm, dịch vụ, gói giải pháp hoặc dự án.
 - Cần chuyển đổi danh sách hạng mục thô (Excel, tin nhắn Zalo, email) thành bảng báo giá có mã số, ngày hiệu lực, chiết khấu và thuế VAT rõ ràng.
 - Cần tạo mẫu báo giá mang nhận diện thương hiệu riêng (logo, màu chủ đạo, chân trang pháp lý, thông tin tài khoản ngân hàng).
 - Cần tùy biến linh hoạt giữa báo giá B2B (đầy đủ Mã số thuế, người đại diện, điều khoản tạm ứng/nghiệm thu) và B2C (gọn nhẹ, nhấn mạnh ưu đãi, tổng tiền cuối cùng).
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Khi người dùng chưa cung cấp đủ dữ liệu, hãy chủ động hỏi tối đa 3-5 ý trọng tâm hoặc áp dụng giá trị mặc định thông minh (Smart Defaults) và đánh dấu `[Cần xác nhận]`:
 
@@ -35,7 +35,7 @@ Khi người dùng chưa cung cấp đủ dữ liệu, hãy chủ động hỏi 
    - Điều khoản thanh toán: Mặc định `50%` tạm ứng khi xác nhận đơn hàng, `50%` sau khi bàn giao/nghiệm thu và xuất hóa đơn GTGT.
    - Chiết khấu thương mại: Ghi rõ chiết khấu theo từng dòng sản phẩm hoặc chiết khấu tổng đơn hàng trước thuế để kế toán dễ hạch toán.
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 1. **Phân loại đối tượng & Ngữ cảnh:**
    - Xác định báo giá thuộc loại **B2B** (cần trang trọng, đầy đủ MST, điều khoản hợp đồng/hóa đơn đỏ) hay **B2C** (trực quan, nhấn mạnh giá trị nhận được và ưu đãi).
@@ -71,7 +71,7 @@ Khi người dùng chưa cung cấp đủ dữ liệu, hãy chủ động hỏi 
   - Khi xuất từ HTML sang PDF, đặt `margin` tối thiểu `12mm` để tránh máy in văn phòng cắt mất viền bảng hoặc chân trang.
   - Nếu bảng dài hơn 1 trang A4, dùng `thead { display: table-header-group; }` để tự động lặp lại tiêu đề cột ở trang tiếp theo.
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 Một bộ sản phẩm đầu ra chuẩn của **AI Báo Giá** gồm:
 
@@ -83,7 +83,7 @@ Một bộ sản phẩm đầu ra chuẩn của **AI Báo Giá** gồm:
 6. **Chân trang & Xác nhận (Signatures):** Đại diện Bên bán (Ký, ghi rõ họ tên/đóng dấu) và Xác nhận của Bên mua (nếu dùng làm đơn đặt hàng kiêm báo giá).
 7. **Tin nhắn gửi kèm (Bonus):** 1 mẫu email/tin nhắn Zalo ngắn gọn, lịch sự để nhân viên kinh doanh gửi file PDF cho khách.
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 Trước khi bàn giao báo giá cho người dùng, đối chiếu đủ các tiêu chí sau và tham khảo mẫu tại [references/templates.md](./references/templates.md):
 
