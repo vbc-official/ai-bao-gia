@@ -1,17 +1,7 @@
 ---
 name: ai-bao-gia
-description: "Xuất báo giá PDF theo mẫu thương hiệu cho doanh nghiệp B2B và khách hàng B2C tại Việt Nam, chuẩn hóa thông tin pháp lý, bảng hạng mục chiết khấu, thuế VAT 8%-10%, số tiền bằng chữ tiếng Việt và bố cục in ấn HTML-to-PDF."
-metadata:
-  code: "AI-27"
-  title: "AI Báo Giá"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Nhân viên kinh doanh"
-  menu_categories:
-    - "Business"
-    - "Documents"
-    - "Made for Vietnam"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Báo Giá: Xuất báo giá PDF theo mẫu thương hiệu cho doanh nghiệp B2B và khách hàng B2C tại Việt Nam, chuẩn hóa thông tin pháp lý, bảng hạng mục chiết khấu, thuế VAT 8%-10%, số tiền bằng chữ tiếng Việt và bố cục in ấn HTML-to-PDF.
 ---
 
 # AI Báo Giá - Xuất Báo Giá Chuyên Nghiệp Chuẩn Thương Hiệu
